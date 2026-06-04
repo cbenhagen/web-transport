@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.2](https://github.com/moq-dev/web-transport/compare/qmux-v0.1.1...qmux-v0.1.2) - 2026-06-04
+
+### Added
+
+- *(qmux)* honor per-stream send priority (sendOrder) ([#246](https://github.com/moq-dev/web-transport/pull/246))
+
 ## [0.0.8](https://github.com/moq-dev/web-transport/compare/qmux-v0.0.7...qmux-v0.0.8) - 2026-05-24
 
 ### Other
